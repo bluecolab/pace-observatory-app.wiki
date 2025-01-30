@@ -7,6 +7,8 @@ For getting started and testing locally please start with the README's:
 - For the frontend: [README.md](../blob/main/aquawatch_mobile_app/README.md#Getting-Started)
 - For the backend: [README.md](../blob/main/backend_py/README.md#Getting-Started)
 
+<hr>
+
 ### Diving Into Depths 
 - [Technical Overview](./Technical-Overview)
 - Frontend
@@ -17,6 +19,8 @@ For getting started and testing locally please start with the README's:
   - Overview 
   - Code Documentation
   - Deployment
+
+<hr>
 
 ### List of Resources and Outside Documentation 
 #### Frontend
