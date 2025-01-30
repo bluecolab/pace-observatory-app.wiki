@@ -7,6 +7,9 @@ For getting started and testing locally please start with the README's:
 - For the frontend: [README.md](../blob/main/aquawatch_mobile_app/README.md#Getting-Started)
 - For the backend: [README.md](../blob/main/backend_py/README.md#Getting-Started)
 
+> [!Note]
+> For many cases you will not need to create your own accounts to be able to test the app. Any account requirements listed on the Wiki are for Blue CoLab. 
+
 <hr>
 
 ### Diving Into Depths 
