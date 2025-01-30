@@ -1,4 +1,16 @@
 # Frontend Code Documentations
+
+## Tech Stack
+-   Languages + Bundler
+    -   [JavaScript 🔗](https://www.typescriptlang.org/)
+    -   [Metro 🔗](https://metrobundler.dev/) (Bundler. under the hood)
+-   Framework
+    -   [React Native 🔗](https://reactnative.dev/)
+-   UI Components
+    -   [Expo 🔗](https://expo.dev/)
+-   Deploy
+    -   Expo CLI
+
 ## Software Requirements
 1. React/React Native (18.3.1, 0.76.6, Metra Open Source) - Serves as our front end alongside other packages.
 

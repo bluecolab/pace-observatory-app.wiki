@@ -14,12 +14,14 @@ For getting started and testing locally please start with the README's:
 - Frontend
   - [Overview](./Frontend)
   - [Code Documentation](./Frontend-Code-Docs)
+    - [Tech Stack](./Frontend-Code-Docs#tech-stack)
     - [Software Requirements](./Frontend-Code-Docs#software-requirements)
     - [Custom Components and Files](./Frontend-Code-Docs#custom-components-and-files)
   - [Deployment](./Frontend-Deployment)
 - Backend
   - [Overview](./Backend) 
   - [Code Documentation](./Backend-Code-Docs)
+    - [Tech Stack](./Backend-Code-Docs#tech-stack)
     - [Software Requirements](./Backend-Code-Docs#software-requirements)
     - [Custom Components and Files](./Backend-Code-Docs#custom-components-and-files)
   - [Deployment](./Backend-Deployment)

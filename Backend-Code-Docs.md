@@ -1,4 +1,14 @@
 # Backend Code Documentations
+
+## Tech Stack
+-   Languages
+    -   [Python 🔗](https://www.python.org/)
+-   UI Components
+    -   [Shiny 🔗](https://shiny.posit.co/py/)
+-   Deploy
+    -   [Shiny Apps IO 🔗](https://www.shinyapps.io/)
+
+
 ## Software Requirements
 1. Python (3.11.* only) - Language used for the shiny app. Shiny does not yet support Python 3.12.
 2. shiny (0.8.1, Winston Chang) - Tool to create interactive web interface for accessing data visualizations. This is where the drop downs come from. 
