@@ -8,7 +8,7 @@ For getting started and testing locally please start with the README's:
 - For the backend: [README.md](../blob/main/backend_py/README.md#Getting-Started)
 
 > [!Note]
-> For many cases you will not need to create your own accounts to be able to test the app. Any account requirements listed on the Wiki are for Blue CoLab. 
+> For many cases you (a Blue CoLab intern or student) will not need to create your own accounts to be able to test the app. Any account requirements listed on the Wiki are for Blue CoLab. 
 
 <hr>
 
