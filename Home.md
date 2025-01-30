@@ -7,7 +7,7 @@ For getting started and testing locally please start with the README's:
 - For the backend: [README.md](../blob/main/backend_py/README.md#Getting-Started)
 
 ### Diving Into Depths 
-- [Technical Overview](./technical_overview.md)
+- [Technical Overview](./technical_overview)
 - Frontend
   - Overview
   - Code Documentation
