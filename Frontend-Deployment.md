@@ -24,7 +24,7 @@ One time steps:
 Deployment (Android):
 1. Update version code in app.json
 2. Open terminal in directory of app.
-3. In a command line enter: `eas build -p android -profile production. `. 
+3. In a command line enter: `eas build --platform android`. 
 
 > [!IMPORTANT]
 > In general build times should take about 10 minutes. The queue time varies, late nights queues are much shorter. 
