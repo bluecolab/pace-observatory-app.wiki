@@ -17,7 +17,8 @@ AquaWatch Mobile App
                   ├─ Poughkeepsie Water Quality Data
                   └─ Yonkers Water Quality Data
 ```
-![Home Page](./frontend/tabs.png)
+<img height='500' src="./tabs.png">
 
+<img height='500' src="./home.gif">
 
-![Home Page?](./frontend/home.gif)
+<video src="./home.webm" width="300" >
