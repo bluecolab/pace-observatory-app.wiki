@@ -1,1 +1,13 @@
-Hello! Sidebar goes here.
+- [Technical Overview](./Technical-Overview)
+- Frontend
+  - [Overview](./Frontend)
+  - [Code Documentation](./Frontend-Code-Docs)
+  - [Deployment](./Frontend-Deployment)
+- Backend
+  - [Overview](./Backend) 
+  - [Code Documentation](./Backend-Code-Docs)
+  - [Deployment](./Backend-Deployment)
+- [Other](./Other)
+  - [Units](./Other#units)
+  - [WQI](./Other#wqi-weights)
+  - [Resources](./Other#list-of-resources-and-outside-documentation)

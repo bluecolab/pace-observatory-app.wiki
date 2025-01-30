@@ -13,13 +13,13 @@ For getting started and testing locally please start with the README's:
 - [Technical Overview](./Technical-Overview)
 - Frontend
   - [Overview](./Frontend)
-  - Code Documentation
+  - [Code Documentation](./Frontend-Code-Docs)
     - Software Requirements
     - Custom Components and Files
   - [Deployment](./Frontend-Deployment)
 - Backend
   - [Overview](./Backend) 
-  - Code Documentation
+  - [Code Documentation](./Backend-Code-Docs)
     - Software Requirements
     - Custom Components and Files
   - [Deployment](./Backend-Deployment)
