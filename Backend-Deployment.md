@@ -2,7 +2,11 @@
 Deployment is handled by [GitHub Actions](https://docs.github.com/en/actions).
 
 ## Requirements
-- shinyapps.io
+- shinyapps.io Account
+- Keys
+   - [token](https://docs.posit.co/shinyapps.io/guide/getting_started/#configure-rsconnect-python) named `RSCONNECT_TOKEN`
+   - [secret](https://docs.posit.co/shinyapps.io/guide/getting_started/#configure-rsconnect-python) named `RSCONNECT_SECRET`.  To add tokens and secrets see [here](https://docs.github.com/en/actions/security-for-github-actions/security-guides/using-secrets-in-github-actions#creating-secrets-for-a-repository).
+   - To access or create tokens and secrets, see here: https://www.shinyapps.io/admin/#/tokens. 
 
 ## Deploying to Dev (https://aquawatchmobile.shinyapps.io/aquawatchmobiledev/)
 1. Test locally.
