@@ -14,30 +14,19 @@ For getting started and testing locally please start with the README's:
 - Frontend
   - [Overview](./Frontend)
   - Code Documentation
-  - Deployment
+    - Software Requirements
+    - Custom Components and Files
+  - [Deployment](./Frontend-Deployment)
 - Backend
-  - Overview 
+  - [Overview](./Backend) 
   - Code Documentation
-  - Deployment
-
-<hr>
-
-### List of Resources and Outside Documentation 
-#### Frontend
-- [JavaScript Docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript) - Our frontend language
-- [Expo Docs](https://docs.expo.dev/) - Framework
-- [Android Studio](https://developer.android.com/studio/intro) - App Dev for Android
-- [Expo Go](https://expo.dev/go) - App Testing for Android/iOS
-- [Google Play Console](https://support.google.com/googleplay/android-developer/answer/6112435?hl=en&ref_topic=3450769&sjid=11159553453248047177-NA) - App Deployment for Android
-
-#### Backend
-- [Python Docs](https://www.python.org/doc/) - Our backend language
-- [Shiny](https://shiny.posit.co/py/docs/overview.html) + [ShinyWidgets](https://shiny.posit.co/py/docs/jupyter-widgets.html) - Helps with interactivity of backend
-- [Shinyapps.io](https://docs.posit.co/shinyapps.io/guide/getting_started/#working-with-shiny-for-python) - Hosts backend
-- [Plotly](https://plotly.com/python/) - Interactive graphs
-- [Pandas](https://pandas.pydata.org/) - Data analysis
-
-#### APIs
-- Blue CoLab API - we really need one..
-- [USGS/HRECOS](https://github.com/DOI-USGS/dataretrieval-python)
-- [OpenWeatherMap](https://openweathermap.org/api)
+    - Software Requirements
+    - Custom Components and Files
+  - [Deployment](./Backend-Deployment)
+- [Other](./Other)
+  - [Units](./Other#units)
+  - [WQI](./Other#wqi-weights)
+  - [Resources](./Other#list-of-resources-and-outside-documentation)
+    - [Frontend](./Other#frontend)
+    - [Backend](./Other#backend)
+    - [APIs](./Other#apis)
