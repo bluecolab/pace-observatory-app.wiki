@@ -6,7 +6,7 @@ Deployment is a manual process.
 ## Requirements
 - Google Developer Account
   - Additional Requirements (beyond the usual like name, email):
-    - Privacy Policy (https://www.freeprivacypolicy.com/live/a7416cc6-daa2-4fef-a9a5-354fd6490016)
+    - Privacy Policy (https://bluecolab.github.io/BlueColab_MobileDataViz/)
     - Website (okaykenji.github.io)
     - Feedback Form (https://docs.google.com/forms/d/1EiEnmUMdi-9sctza0u7vyeFb72yeLmUnjuCL5ABabn0/edit)
 - Expo Developer Account 
