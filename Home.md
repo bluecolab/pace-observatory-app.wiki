@@ -12,7 +12,7 @@ For getting started and testing locally please start with the README's:
 ### Diving Into Depths 
 - [Technical Overview](./Technical-Overview)
 - Frontend
-  - Overview
+  - [Overview](./Frontend)
   - Code Documentation
   - Deployment
 - Backend

@@ -1,6 +1,6 @@
 # Frontend
 
-The following section dives into screens. Communicates what the app is supposed to do - not how to do it. (i.e. functional requirement)
+The following section dives into screens. Communicates what the app is supposed to do - not how to do it (i.e. functional requirements).
 
 ## Screen Overviews
 ``` 
