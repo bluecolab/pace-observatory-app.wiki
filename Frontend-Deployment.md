@@ -12,9 +12,17 @@ Deployment is a manual process.
 - Expo Developer Account 
 - Keys
   - [Expo Personal Access Token](https://expo.dev/settings/access-tokens) with the name `EXPO_TOKEN`. To add tokens see [here](https://docs.github.com/en/actions/security-for-github-actions/security-guides/using-secrets-in-github-actions#creating-secrets-for-a-repository).
+  - To create your PA Token see here: https://expo.dev/settings/access-tokens.
 
 ## Deploying to Android
-TBD
+1. Test locally
+2. Open a PR that has frontend changes. Must be in aquawatch_mobile_app directory.
+3. Merge the PR
+4. A GitHub workflow should be triggred. 
+5. Login into Blue CoLab's Expo account.
+6. Navigate to most recent build (it will be there, but may still be building).
+7. Download the app bundle build once complete. Should be `.aab` file.
+8. Play Console: Create a new release, upload the new bundle for it, create a release notes. Submit it for review by Google Play. 
 
 ## Deploying to iOS
 TBD
