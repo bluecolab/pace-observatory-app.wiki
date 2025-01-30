@@ -1,4 +1,4 @@
-# Deploying Backend
+# Deploying Frontend
 Deployment will handled by [GitHub Actions](https://docs.github.com/en/actions).
 
 ## Requirements
