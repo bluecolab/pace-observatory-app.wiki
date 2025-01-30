@@ -1,5 +1,7 @@
 # Deploying Frontend
-Deployment will handled by [GitHub Actions](https://docs.github.com/en/actions).
+Building is handled by [GitHub Actions](https://docs.github.com/en/actions).
+
+Deployment is a manual process.
 
 ## Requirements
 - Google Developer Account
@@ -8,7 +10,8 @@ Deployment will handled by [GitHub Actions](https://docs.github.com/en/actions).
     - Website (okaykenji.github.io)
     - Feedback Form (https://docs.google.com/forms/d/1EiEnmUMdi-9sctza0u7vyeFb72yeLmUnjuCL5ABabn0/edit)
 - Expo Developer Account 
-
+- Keys
+  - [Expo Personal Access Token](https://expo.dev/settings/access-tokens) with the name `EXPO_TOKEN`. To add tokens see [here](https://docs.github.com/en/actions/security-for-github-actions/security-guides/using-secrets-in-github-actions#creating-secrets-for-a-repository).
 
 ## Deploying to Android
 TBD
