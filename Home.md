@@ -20,6 +20,7 @@ For getting started and testing locally please start with the README's:
     - [Tech Stack](./Frontend-Code-Docs#tech-stack)
     - [Software Requirements](./Frontend-Code-Docs#software-requirements)
     - [Custom Components and Files](./Frontend-Code-Docs#custom-components-and-files)
+    - [Updating Dependencies](./Frontend-Code-Docs#Updating-Dependencies)
   - [Deployment](./Frontend-Deployment)
 - Backend
   - [Overview](./Backend) 
@@ -27,6 +28,7 @@ For getting started and testing locally please start with the README's:
     - [Tech Stack](./Backend-Code-Docs#tech-stack)
     - [Software Requirements](./Backend-Code-Docs#software-requirements)
     - [Custom Components and Files](./Backend-Code-Docs#custom-components-and-files)
+    - [Updating Dependencies](./Backend-Code-Docs#Updating-Dependencies)
   - [Deployment](./Backend-Deployment)
 - [Other](./Other)
   - [Units](./Other#units)

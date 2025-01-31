@@ -64,6 +64,6 @@ CustomWebView Sample:
 ```tsx
 <CustomWebView uri="https://bluecolab.blogs.pace.edu/blog-app/" />
 ```
-
-
-
+### Updating Dependencies
+- See here: https://docs.expo.dev/workflow/upgrading-expo-sdk-walkthrough/. Remember to run `npx expo install --fix`.
+- They'll most likely poste updates here: https://expo.dev/blog/

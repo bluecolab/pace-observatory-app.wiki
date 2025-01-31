@@ -26,3 +26,10 @@
 | app.py | Entry file for webapp | 
 
 The rest are as the names suggest.
+
+### Updating Dependencies
+- Run `pip install <package_name> -U` for each package listed in the `requirements.txt`.
+  - Take a look at the new package version installed and update the `requirements.txt` with the new version.
+  - See here for more info: https://stackoverflow.com/a/47071257
+- They'll most likely poste updates here: https://github.com/posit-dev/py-shiny/releases
+  - Other libraries may update as well but this is the main one to keep track of.
