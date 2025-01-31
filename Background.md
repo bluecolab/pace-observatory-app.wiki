@@ -9,14 +9,16 @@ For detailed process models, you can view them on Figma [here](https://www.figma
 
 For a detailed software specification document, [click here](https://docs.google.com/document/d/1jLOfLNpO9n5WtAkfG0nEC0G0osjd11xt/edit?usp=sharing&ouid=111444997732881039746&rtpof=true&sd=true).
 
-## History
+## A Brief History
 ```mermaid
 timeline
         title AquaWatch Mobile
         section Fall 2023
-          Blue Jelly : The OG turbidity app. I mean, the OG AquaWatch Mobile. Developed for Software Engierring (CS 389, at that time). 
+          Blue Jelly : The OG turbidity app. I mean, the OG AquaWatch Mobile. Developed for Software Engineering (CS 389, at that time).
         section Spring 2024
-          Data Divas : Loren
+          Data Divas : Improved version of AquaWatch Mobile to prepare for release. Released a closed beta on Android. 
         section Fall 2024
-          Completed : Loren
+          Completed : Added AQI - fixed Expo version issues.
 ```
+
+Want more history? Check our commits. :)
