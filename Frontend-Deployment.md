@@ -30,7 +30,7 @@ TBD
 ## Manual Deployment
 One time steps:
 1. In a command line enter: `npm install -g eas-cli`
-2. In a command line enter: `eas login and login. `
+2. In a command line enter: `eas login` and login.
 
 Deployment (Android):
 1. Update version code in app.json
