@@ -7,4 +7,4 @@
   - [Units](./Other#units)
   - [WQI](./Other#wqi-weights)
   - [Resources](./Other#list-of-resources-and-outside-documentation)
-  - [Versions](./versions.md)
+  - [Versions](./versions)
