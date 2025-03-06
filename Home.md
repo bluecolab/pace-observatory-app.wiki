@@ -27,3 +27,4 @@ For getting started and testing locally please start with the README:
   - [Resources](./Other#list-of-resources-and-outside-documentation)
     - [Frontend](./Other#frontend)
     - [APIs](./Other#apis)
+  - [Versions](./versions.md)
