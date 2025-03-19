@@ -51,7 +51,11 @@ February 27, 2025; Last commit: [48cf527](https://github.com/bluecolab/BlueColab
 ### Description
 - Added Hudson River Data support
 
-<!-- ## 1.5 
-New UI, new settings, revanoted UI -->
+## 1.5 - 1.5.4 - New Home Page
+March 15, 2025; Last commit: [3299952](https://github.com/bluecolab/BlueColab_MobileDataViz/tree/32999529f4c7baf1ffc42b2d11b74829aad992cf); Commit History: [February-March 2025](https://github.com/bluecolab/BlueColab_MobileDataViz/commits/main/?since=2025-02-27&until=2025-03-15)
 
+### Description
+- Revamped home page with the current data
+- New look to home page
+- Start of current data page
 

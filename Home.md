@@ -6,15 +6,13 @@ For general information about the project checkout our main [README.md](https://
 For getting started and testing locally please start with the README:
 - For the frontend: [README.md](../blob/main/aquawatch_mobile_app/README.md#Getting-Started)
 
-> [!Note]
-> For many cases you (a Blue CoLab intern or student) will not need to create your own accounts to be able to test the app. Any account requirements listed on the Wiki are for Blue CoLab. 
 
 <hr>
 
 ### Diving Into Depths 
 - [Technical Overview](./Technical-Overview)
+- Functional Requirements
 - Frontend
-  - [Overview](./Frontend)
   - [Code Documentation](./Frontend-Code-Docs)
     - [Tech Stack](./Frontend-Code-Docs#tech-stack)
     - [Software Requirements](./Frontend-Code-Docs#software-requirements)

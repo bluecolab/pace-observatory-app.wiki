@@ -2,14 +2,18 @@
 
 ## Tech Stack
 -   Languages + Bundler
-    -   [JavaScript 🔗](https://www.typescriptlang.org/)
-    -   [Metro 🔗](https://metrobundler.dev/) (Bundler. under the hood)
+    -   [JavaScript](https://www.typescriptlang.org/)
+    -   [Metro](https://metrobundler.dev/) (Bundler. under the hood)
 -   Framework
-    -   [React Native 🔗](https://reactnative.dev/)
+    -   [React Native](https://reactnative.dev/)
 -   UI Components
-    -   [Expo 🔗](https://expo.dev/)
+    -   [Expo](https://expo.dev/)
+-   Styling 
+    -   [Tailwind](https://tailwindcss.com/docs/installation/using-vite) + [Nativewind](https://www.nativewind.dev/)
 -   Deploy
-    -   Expo CLI
+    -   [Expo EAS](https://expo.dev/eas)
+-   Linting
+    -   [ESLint](https://eslint.org/)
 
 ## Software Requirements
 1. React/React Native (18.3.1, 0.76.6, Metra Open Source) - Serves as our front end alongside other packages.
