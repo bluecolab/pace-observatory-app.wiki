@@ -1,16 +1,24 @@
 # Frontend Code Documentations
 
+Questions? Read the [QA](./QA) side by side and it may answer your questions.
+
 ## Tech Stack
--   Languages + Bundler
+-   Languages
     -   [JavaScript](https://www.typescriptlang.org/)
-    -   [Metro](https://metrobundler.dev/) (Bundler. under the hood)
--   Framework
+-   Library
+    -   [React](https://react.dev)
+-   Framework + UI Components
     -   [React Native](https://reactnative.dev/)
--   UI Components
     -   [Expo](https://expo.dev/)
+-   Visualizations
+    -   [Victory](https://commerce.nearform.com/open-source/victory-native/)
 -   Styling 
     -   [Tailwind](https://tailwindcss.com/docs/installation/using-vite) + [Nativewind](https://www.nativewind.dev/)
--   Deploy
+-   Bundler
+    -   [Metro](https://metrobundler.dev/)
+-   Compiler
+    -   [Babel](https://babeljs.io/)   
+-   Build
     -   [Expo EAS](https://expo.dev/eas)
 -   Linting
     -   [ESLint](https://eslint.org/)
