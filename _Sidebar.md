@@ -1,7 +1,6 @@
 - [Technical Overview](./Technical-Overview)
 - [Functional Requirements](./FunctionalRequirements)
 - Frontend
-  - [Overview](./Frontend)
   - [Code Documentation](./Frontend-Code-Docs)
   - [Deployment](./Frontend-Deployment)
 - [Other](./Other)
