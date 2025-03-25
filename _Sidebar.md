@@ -3,8 +3,7 @@
 - Frontend
   - [Code Documentation](./Frontend-Code-Docs)
     - [Tech Stack](./Frontend-Code-Docs#tech-stack)
-    - [Software Requirements](./Frontend-Code-Docs#software-requirements)
-    - [Custom Components and Files](./Frontend-Code-Docs#custom-components-and-files)
+    <!-- - [Custom Components and Files](./Frontend-Code-Docs#custom-components-and-files) -->
     - [Updating Dependencies](./Frontend-Code-Docs#Updating-Dependencies)
   - [Deployment](./Frontend-Deployment)
 - [Other](./Other)
