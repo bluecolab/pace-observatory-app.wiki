@@ -3,7 +3,7 @@
 Questions? Read the [QA](./QA) side by side and it may answer your questions.
 
 ## Tech Stack
--   Languages
+-   <abbr title="test">Languages</abbr>
     -   [JavaScript](https://www.typescriptlang.org/)
 -   Library
     -   [React](https://react.dev)
