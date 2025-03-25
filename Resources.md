@@ -1,24 +1,3 @@
-## Units
-|Param | Unit|
-|------|------|
-|Cond | mS/cm|
-|DOpct| %|
-|Sal |ppt|
-|Temp| F|
-|Turb | NTU|
-|pH  | N/A|
-
-
-## WQI Weights
-|Param | Weight|
-|------|------|
-|Cond | 0.08|
-|DOpct |  0.34|
-|Temp | 0.2|
-|Turb | 0.16|
-|pH | 0.22|
-
-
 ## List of Resources and Outside Documentation 
 #### Frontend
 - [JavaScript Docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript) - Our frontend language
