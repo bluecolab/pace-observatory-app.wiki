@@ -2,10 +2,9 @@
 - [Technical Overview](./Technical-Overview)
 - [Functional Requirements](./FunctionalRequirements)
 - Frontend
-  - [Code Documentation](./Frontend-Code-Docs)
-    - [Tech Stack](./Frontend-Code-Docs#tech-stack)
-    <!-- - [Custom Components and Files](./Frontend-Code-Docs#custom-components-and-files) -->
-    - [Updating Dependencies](./Frontend-Code-Docs#Updating-Dependencies)
+  - [Dependencies Documentations](./Dependencies-Documentations)
+  - [Project Structure](./Project-Structure)
+  - [Checks And Updates](./Checks-And-Updates)
   - [Deployment](./Frontend-Deployment)
 - [Other](./Other)
   - [Units](./Other#units)

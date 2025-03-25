@@ -1,4 +1,4 @@
-# Frontend Code Documentations
+# Dependencies Documentations
 
 ## Tech Stack
 The tech stack is list of all the languages, frameworks, UI components etc. we use. Hover the &#9432; to learn more. The specific versions of each software (if needed) are listed in the package.json.    
@@ -22,6 +22,8 @@ The tech stack is list of all the languages, frameworks, UI components etc. we u
     -   [Axios](https://axios-http.com/) <abbr title="Axios is a library used to make the API requests.">&#9432;</abbr>
 -   Date Handler <abbr title="We use third-party libraries as the built in Date object has quirks and limitations.">&#9432;</abbr>
     -   [Luxon](https://moment.github.io/luxon/#/) <abbr title="Luxon is our way of managing time.">&#9432;</abbr>
+-   Local Previewing
+    -   [Expo CLI](https://docs.expo.dev/more/expo-cli/) <abbr title="Expo provides many tools to help with testing and previewing.">&#9432;</abbr>
 -   Bundler <abbr title="A bundler is used during the build process. It combines all the JavaScript, assets, and dependencies into one big file.">&#9432;</abbr>
     -   [Metro](https://metrobundler.dev/) <abbr title="Metro is a bundler that was built for React Native apps. Some configuration, such as those for Nativewind can be found on metro.config.js.">&#9432;</abbr>
 -   Compiler <abbr title="A compiler converts any newer JavaScript syntax into JavaScript that's supported by React Native. 
@@ -32,3 +34,13 @@ The tech stack is list of all the languages, frameworks, UI components etc. we u
     -   [Expo EAS](https://expo.dev/eas) <abbr title="Expo provides a free service to build apps.">&#9432;</abbr>
 -   Linting <abbr title="Linting is a form of static code analysis, checking the code for potential errors without actually running it.">&#9432;</abbr>
     -   [ESLint](https://eslint.org/) <abbr title="We use ESLint as our linter for the project. Generally make sure there are no errors. Warning are not ideal but can be kept.">&#9432;</abbr>
+
+## Adding New Dependencies
+1. Navigate in your terminal to the aquawatch_mobile_app directory:
+   ```bash
+   cd /BlueColab_MobileDataViz/aquawatch_mobile_app/
+   ```
+2. To install dependencies run the following project:
+    ```bash
+    npx expo install <package-name>
+    ```
