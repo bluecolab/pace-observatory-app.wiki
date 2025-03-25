@@ -1,5 +1,17 @@
 # Version History
 
+## A Brief History
+```mermaid
+timeline
+        title AquaWatch Mobile
+        section Fall 2023
+          Blue Jelly : The OG turbidity app. I mean, the OG AquaWatch Mobile. Developed for Software Engineering (CS 389, at that time).
+        section Spring 2024
+          Data Divas : Improved version of AquaWatch Mobile to prepare for release. Released a closed beta on Android. 
+        section Fall 2024
+          Completed : Added AQI - fixed Expo version issues.
+```
+
 ## v0.9 - The Beginning
 December 11, 2023; Last commit: [0b25304](https://github.com/esorbella/BlueColab_MobileDataViz/tree/0b25304ff3fbbc92f1d83ebf258fb7dfeb3c8c2b); Commit History: [September - December 2023](https://github.com/esorbella/BlueColab_MobileDataViz/commits/main/?since=2023-09-18&until=2023-12-11);
 
