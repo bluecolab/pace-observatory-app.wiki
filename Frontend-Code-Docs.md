@@ -18,6 +18,10 @@ The tech stack is list of all the languages, frameworks, UI components etc. we u
 -   Styling <abbr title="Styling helps control how the app looks, make it visually appealing.
 ">&#9432;</abbr>
     -   [Tailwind](https://tailwindcss.com/docs/installation/using-vite) + [Nativewind](https://www.nativewind.dev/) <abbr title="Tailwind is a way of creating inline styling. Helps condense the amount of CSS you would need to write. Nativewind is the version of Tailwind built for React Native apps.">&#9432;</abbr>
+-   API Requests 
+    -   [Axios](https://axios-http.com/) <abbr title="Axios is a library used to make the API requests.">&#9432;</abbr>
+-   Date Handler <abbr title="We use third-party libraries as the built in Date object has quirks and limitations.">&#9432;</abbr>
+    -   [Luxon](https://moment.github.io/luxon/#/) <abbr title="Luxon is our way of managing time.">&#9432;</abbr>
 -   Bundler <abbr title="A bundler is used during the build process. It combines all the JavaScript, assets, and dependencies into one big file.">&#9432;</abbr>
     -   [Metro](https://metrobundler.dev/) <abbr title="Metro is a bundler that was built for React Native apps. Some configuration, such as those for Nativewind can be found on metro.config.js.">&#9432;</abbr>
 -   Compiler <abbr title="A compiler converts any newer JavaScript syntax into JavaScript that's supported by React Native. 
