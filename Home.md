@@ -11,7 +11,7 @@ For getting started and testing locally please start with the README:
 
 ### Diving Into Depths 
 - [Technical Overview](./Technical-Overview)
-- [Functional Requirements](./FunctionalRequirements)
+- [Functional Requirements](./Functional-Requirements)
 - Frontend
   - [Dependencies Documentations](./Dependencies-Documentations)
   - [Project Structure](./Project-Structure)
