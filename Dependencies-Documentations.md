@@ -46,7 +46,7 @@ The tech stack is list of all the languages, frameworks, UI components etc. we u
     ```
 
 > [!NOTE]
-> Using `npx expo install` is preferable over `npm install` because it ensures compatible versions of packages are installed.
+> Using `npx expo install <package-name>` is preferable over `npm install <package-name>` because it ensures compatible versions of packages are installed.
 
 ## Updating Dependencies
 1. Navigate in your terminal to the aquawatch_mobile_app directory:
@@ -82,3 +82,24 @@ At times Expo made have major version updates. In that case:
 2. To update expo run the following command:
     ```bash
     npm uninstall <package-name>
+    ```
+
+## Fixing Weird Dependencies Issues
+Just getting funky errors with dependencies, you expect it to work but doesn't?
+Try step 4 first. If that doesn't work follow 1-4. 
+1. Navigate in your terminal to the aquawatch_mobile_app directory:
+   ```bash
+   cd /BlueColab_MobileDataViz/aquawatch_mobile_app/
+   ```
+2.  Remove the node_modules directory. Do it manually or via the command line:
+    ```bash
+    rm -rf node_modules
+    ```
+3. Reinstall dependencies:
+   ```bash
+   npm install
+   ```
+4. Clear the bundler cache, and start:
+   ```bash
+   npx expo start -c
+   ```
