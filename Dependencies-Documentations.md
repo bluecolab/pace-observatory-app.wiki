@@ -38,7 +38,7 @@ The tech stack is list of all the languages, frameworks, UI components etc. we u
 ## Adding New Dependencies
 1. Navigate in your terminal to the aquawatch_mobile_app directory:
    ```bash
-   cd /BlueColab_MobileDataViz/aquawatch_mobile_app/
+   cd ./aquawatch_mobile_app/
    ```
 2. To install dependencies run the following command:
     ```bash
@@ -51,7 +51,7 @@ The tech stack is list of all the languages, frameworks, UI components etc. we u
 ## Updating Dependencies
 1. Navigate in your terminal to the aquawatch_mobile_app directory:
    ```bash
-   cd /BlueColab_MobileDataViz/aquawatch_mobile_app/
+   cd ./aquawatch_mobile_app/
    ```
 2. To update dependencies run the following command:
     ```bash
@@ -66,7 +66,7 @@ The tech stack is list of all the languages, frameworks, UI components etc. we u
 At times Expo made have major version updates. In that case:
 1. Navigate in your terminal to the aquawatch_mobile_app directory:
    ```bash
-   cd /BlueColab_MobileDataViz/aquawatch_mobile_app/
+   cd ./aquawatch_mobile_app/
    ```
 2. To update expo run the following command:
     ```bash
@@ -77,7 +77,7 @@ At times Expo made have major version updates. In that case:
 1. Verify you are not using the dependency. Note there are some expo dependencies that we d
 2. Navigate in your terminal to the aquawatch_mobile_app directory:
    ```bash
-   cd /BlueColab_MobileDataViz/aquawatch_mobile_app/
+   cd ./aquawatch_mobile_app/
    ```
 2. To update expo run the following command:
     ```bash
@@ -89,7 +89,7 @@ Just getting funky errors with dependencies, you expect it to work but doesn't?
 Try step 4 first. If that doesn't work follow 1-4. 
 1. Navigate in your terminal to the aquawatch_mobile_app directory:
    ```bash
-   cd /BlueColab_MobileDataViz/aquawatch_mobile_app/
+   cd ./aquawatch_mobile_app/
    ```
 2.  Remove the node_modules directory. Do it manually or via the command line:
     ```bash

@@ -10,4 +10,3 @@
 - Blue CoLab API - we really need one..
 - [USGS/HRECOS](https://github.com/DOI-USGS/dataretrieval-python)
 - [OpenWeatherMap](https://openweathermap.org/api)
-
