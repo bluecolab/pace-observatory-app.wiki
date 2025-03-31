@@ -40,7 +40,45 @@ The tech stack is list of all the languages, frameworks, UI components etc. we u
    ```bash
    cd /BlueColab_MobileDataViz/aquawatch_mobile_app/
    ```
-2. To install dependencies run the following project:
+2. To install dependencies run the following command:
     ```bash
     npx expo install <package-name>
     ```
+
+> [!NOTE]
+> Using `npx expo install` is preferable over `npm install` because it ensures compatible versions of packages are installed.
+
+## Updating Dependencies
+1. Navigate in your terminal to the aquawatch_mobile_app directory:
+   ```bash
+   cd /BlueColab_MobileDataViz/aquawatch_mobile_app/
+   ```
+2. To update dependencies run the following command:
+    ```bash
+    npx expo install --fix
+    ```
+3. Alternatively individual packages can be updated via:
+     ```bash
+    npx expo install <package-name>
+    ```
+
+## Major Updates to Dependencies
+At times Expo made have major version updates. In that case:
+1. Navigate in your terminal to the aquawatch_mobile_app directory:
+   ```bash
+   cd /BlueColab_MobileDataViz/aquawatch_mobile_app/
+   ```
+2. To update expo run the following command:
+    ```bash
+    npx expo install expo@latest --fix
+    ```
+
+## Removing Dependencies
+1. Verify you are not using the dependency. Note there are some expo dependencies that we d
+2. Navigate in your terminal to the aquawatch_mobile_app directory:
+   ```bash
+   cd /BlueColab_MobileDataViz/aquawatch_mobile_app/
+   ```
+2. To update expo run the following command:
+    ```bash
+    npm uninstall <package-name>
