@@ -107,14 +107,14 @@ None, it should already be installed assuming the previous setup functions have 
    ```
 2. To run the spell check:
     ```bash
-    npm lint
+    npm run lint
     ```
 
 ### Fixes
 Look at issues and Google fixes.
 
 ### Exceptions
-The config files is found at [.cspell.json](../blob/main/aquawatch_mobile_app/.eslintrc.js) in aquawatch_mobile_app directory.
+The config files is found at [.eslintrc.js](../blob/main/aquawatch_mobile_app/.eslintrc.js) in aquawatch_mobile_app directory.
 
 ## Other notes
 The above checks will run when someone opens a pull request on the main branch. Check the logs to see if the tests pass. The only check currently that will cause a failure is the cspell. All others will show warnings but not errors.
