@@ -17,7 +17,7 @@ flowchart TD
 Outside of the app, we use three different services. Split into two different types (1) Data providers and (2) content provider(s).
 
 Data providers:
-1. ***Blue CoLab API*** - Used to fetch data for Choate Pond (from Ada specifically).
+1. *Blue CoLab API* - Used to fetch data for Choate Pond (from Ada specifically).
    1. API calls are made directly from the application.
    2. To change the look, edit the corresponding file in [aquawatch_mobile_app](../blob/main/aquawatch_mobile_app).
 

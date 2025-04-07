@@ -5,6 +5,7 @@
   - [Dependencies Documentations](./Dependencies-Documentations)
   - [Project Structure](./Project-Structure)
   - [Checks And Updates](./Checks-And-Updates)
+  - [Configs](./Config.md)
   - [Deployment](./Frontend-Deployment)
 - Other
   - [Units](./Units)

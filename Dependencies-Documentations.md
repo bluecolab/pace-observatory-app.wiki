@@ -5,7 +5,7 @@ The tech stack is list of all the languages, frameworks, UI components etc. we u
 
 -   Languages
     -   [JavaScript](https://www.typescriptlang.org/)
--   Library <abbr title="Libraries are pre-written code that helps you create apps. In this case the main library we use for this app is React. ">&#9432;</abbr>
+-   Library <abbr title="Libraries are pre-written code that helps you create apps. In this case the main library we use for this app is React.">&#9432;</abbr>
     -   [React](https://react.dev) <abbr title="React is the library used to help create the interactive and responsive UIs. It splits the App into components (parts) and if data changes or user interacts it is able to efficiently update them.">&#9432;</abbr>
 -   Framework + UI Components <abbr title="A framework provides additional tools, APIs, and libraries to make development easier.">&#9432;</abbr>
     -   [React Native](https://reactnative.dev/) <abbr title="React Native builds on top of React. Instead of making components browser based, it instead converts them to components that are native to your phone. By itself it's still bare bones.
