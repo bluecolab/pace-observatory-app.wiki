@@ -1,7 +1,7 @@
 ## Units
 |Param | Unit|
 |------|------|
-|Cond | mS/cm|
+|Cond | µS/cm|
 |DOpct| %|
 |Sal |ppt|
 |Temp| F|
