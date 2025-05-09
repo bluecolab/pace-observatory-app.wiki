@@ -9,7 +9,7 @@ timeline
         section Spring 2024
           Data Divas : Improved version of AquaWatch Mobile to prepare for release. Released a closed beta on Android. 
         section Fall 2024
-          Completed : Added AQI - fixed Expo version issues.
+          Blue Shield : Added AQI - fixed Expo version issues.
 ```
 
 ## v0.9 - The Beginning
