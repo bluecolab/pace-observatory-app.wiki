@@ -13,7 +13,7 @@ The tech stack is list of all the languages, frameworks, UI components etc. we u
     -   [Expo](https://expo.dev/) <abbr title="Expo builds on top of React Native and handles all of the setup and configuration normally required. It also provides the ability to get camera or location in a much easier fashion.It also provides helpful tools lke the Expo Go app or Expo EAS services which help make development easier.">&#9432;</abbr>
 -   Visualizations <abbr title="We need visualizations for the graphically displaying water data.
 ">&#9432;</abbr>
-    -   [Victory](https://commerce.nearform.com/open-source/victory-native/) <abbr title="Victory (Victory-Native) is used to create the line and gauge chart.   
+    -   [Victory Native](https://commerce.nearform.com/open-source/victory-native/) <abbr title="Victory (Victory-Native) is used to create the line and gauge chart.   
 ">&#9432;</abbr>
 -   Styling <abbr title="Styling helps control how the app looks, make it visually appealing.
 ">&#9432;</abbr>
