@@ -4,7 +4,7 @@
 The tech stack is list of all the languages, frameworks, UI components etc. we use. Hover the &#9432; to learn more. The specific versions of each software (if needed) are listed in the package.json.    
 
 -   Languages
-    -   [JavaScript](https://www.typescriptlang.org/)
+    -   [TypeScript](https://www.typescriptlang.org/)
 -   Library <abbr title="Libraries are pre-written code that helps you create apps. In this case the main library we use for this app is React.">&#9432;</abbr>
     -   [React](https://react.dev) <abbr title="React is the library used to help create the interactive and responsive UIs. It splits the App into components (parts) and if data changes or user interacts it is able to efficiently update them.">&#9432;</abbr>
 -   Framework + UI Components <abbr title="A framework provides additional tools, APIs, and libraries to make development easier.">&#9432;</abbr>
