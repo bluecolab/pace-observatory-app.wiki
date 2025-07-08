@@ -2,7 +2,7 @@
 - [Technical Overview](./Technical-Overview)
 - [Functional Requirements](./Functional-Requirements)
 - Frontend
-  - [High-Level Frontend Technical Overview](./High-Level-Frontend-Technical-Overview)
+  - [Frontend Technical Overview](./Frontend-Technical-Overview)
   - [Dependencies Documentations](./Dependencies-Documentations)
   - [Project Structure](./Project-Structure)
   - [Checks And Updates](./Checks-And-Updates)
