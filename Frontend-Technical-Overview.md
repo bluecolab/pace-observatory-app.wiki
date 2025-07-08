@@ -17,6 +17,8 @@ The tech stack is list of all the languages, frameworks, UI components etc. we u
 -   Styling <abbr title="Styling helps control how the app looks, make it visually appealing.
 ">&#9432;</abbr>
     -   [Tailwind](https://tailwindcss.com/docs/installation/using-vite) + [Nativewind](https://www.nativewind.dev/) <abbr title="Tailwind is a way of creating inline styling. Helps condense the amount of CSS you would need to write. Nativewind is the version of Tailwind built for React Native apps.">&#9432;</abbr>
+-   Routing <abbr title="How users navigate the app.">&#9432;</abbr>
+    -   [Expo Router](https://docs.expo.dev/router/introduction/) <abbr title="Enables file-based navigation.">&#9432;</abbr> 
 -   API Requests 
     -   [Axios](https://axios-http.com/) <abbr title="Axios is a library used to make the API requests.">&#9432;</abbr>
 -   Date Handler <abbr title="We use third-party libraries as the built in Date object has quirks and limitations.">&#9432;</abbr>
@@ -35,16 +37,18 @@ The tech stack is list of all the languages, frameworks, UI components etc. we u
     -   [ESLint](https://eslint.org/) <abbr title="We use ESLint as our linter for the project. Generally make sure there are no errors. Warning are not ideal but can be kept.">&#9432;</abbr>
 
 
-## Custom Components and Files
-### Files
-| File | Purpose |
-| ----- | ------- |
-| style.js | Global stylesheet for whole app. | 
-| styleCard.js | Stylesheet for gradient card. | 
-| package.json | Node/NPM Config file | 
-| eas.json | EAS config file |
-| app.json | Expo Config file | 
-| App.js | Entry file - where the app starts | 
-| ./screens/ | Folder containing all the screens | 
+### File structure
+We use [file-based navigation](https://docs.expo.dev/router/basics/core-concepts/) provided via the [Expo Router](https://docs.expo.dev/router/introduction/) for navigation.
 
+Please follow this structure when creating new files:
 
+aquawatch_mobile_app - Parent folder, for all sob-directories and config files
+├───app - For all app pages and navigation related files
+│   └───(tabs) - Our main navigation pattern, all pages should be under this directory
+├───assets - For all images, icons, and fonts
+├───components - For all of the custom components (building blocks of pages)
+├───contexts - For all of the custom contexts (a way to share data between all pages and components)
+├───hooks - For all of the custom hooks (reusable logic for state, data fetching, etc.)
+├───patches - For patches needed to fix broken npm packages
+└───types - For all custom TypeScript type definitions
+Each of the above directories may be organized even further, grouped by similar functionality.
