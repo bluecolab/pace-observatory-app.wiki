@@ -20,17 +20,27 @@ Learn more: [metro.config.js](https://docs.expo.dev/versions/latest/config/metro
 
 Purpose: Metro is used as to combined all the JavaScript into one big file. 
 
-# .eslintrc.js
-Learn more: [.eslintrc.js](https://eslint.org/docs/latest/use/configure/configuration-files-deprecated) and [official docs](https://docs.expo.dev/guides/using-eslint/)
+# eslint.config.cjs
+Learn more: [eslint.config.cjs](https://eslint.org/docs/latest/use/configure/configuration-files)
 
-Purpose: Configure how our project is linted (static code checked)
+Purpose: Configure how our project is linted (static code checked).
 
-# tailwind
+# prettier.config.js
+Learn more: [prettier.config.js](https://prettier.io/docs/configuration)
+
+Purpose: Configure how our project is formatted.
+
+# tailwind.config.js
 Learn more: [tailwind.config.js](https://v2.tailwindcss.com/docs/configuration)
 
-Purpose: Tailwind (styling config). You can define custom colors here.
+Purpose: Tailwind (styling) config. You can define custom colors here.
 
-# cspell 
+# tsconfig.json
+Learn more: [tsconfig.json](https://www.typescriptlang.org/docs/handbook/tsconfig-json.html)
+
+Purpose: Typescript config.
+
+# .cspell.json
 Learn more: [.cspell.json](https://cspell.org/docs/getting-started#1-create-a-configuration-file)
 
-Purpose: To make Leanne happy.
+Purpose: To add custom words which CSpell will ignore when doing spelling checks.
