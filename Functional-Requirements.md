@@ -30,5 +30,3 @@ The app presents a solution to this. We present water quality right to your fing
 13. Also, we can't just provide water data. That is boring. Thus ideas to enhance user experience are: access to Blue CoLab Blogs and also wild life in Choate Pond. 
 
 There's implicit requirements as well. If we have multiple locations we need a way to switch between them. They will not be listed here.
-
-Again this document outlines what the app should. How the app does it can and has changed. Our current choices are documented here in the Wiki.
