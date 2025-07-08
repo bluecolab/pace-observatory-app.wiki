@@ -1,4 +1,4 @@
-## Functional Requirements (non-functional too)
+## Functional Requirements
 Purpose: Outline what the app should do. Define what is in scope and not in scope.
 
 ### Project Overview
