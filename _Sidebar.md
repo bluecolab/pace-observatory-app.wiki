@@ -5,7 +5,7 @@
   - [Frontend Technical Overview](./Frontend-Technical-Overview)
   - [Dependencies Documentations](./Dependencies-Documentations)
   - [Checks And Updates](./Checks-And-Updates)
-  - [Configs](./Config.md)
+  - [Configs](./Config)
   - [Deployment](./Frontend-Deployment)
 - Other
   - [Units](./Units)
