@@ -41,7 +41,7 @@ The tech stack is list of all the languages, frameworks, UI components etc. we u
 We use [file-based navigation](https://docs.expo.dev/router/basics/core-concepts/) provided via the [Expo Router](https://docs.expo.dev/router/introduction/) for navigation.
 
 Please follow this structure when creating new files:
-
+```
 aquawatch_mobile_app - Parent folder, for all sob-directories and config files
 ├───app - For all app pages and navigation related files
 │   └───(tabs) - Our main navigation pattern, all pages should be under this directory
@@ -51,4 +51,5 @@ aquawatch_mobile_app - Parent folder, for all sob-directories and config files
 ├───hooks - For all of the custom hooks (reusable logic for state, data fetching, etc.)
 ├───patches - For patches needed to fix broken npm packages
 └───types - For all custom TypeScript type definitions
+```
 Each of the above directories may be organized even further, grouped by similar functionality.
