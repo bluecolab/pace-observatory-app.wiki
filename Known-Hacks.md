@@ -10,3 +10,4 @@ Two major 'hacks' documented as follows:
 
     1d. Commit the changes. See here: https://www.npmjs.com/package/patch-package#set-up
 2. We are over-riding the version of `@shopify/react-native-skia` used by `victory-native` 2.0.0-next.4 - see here: [victory-native-xl#556](https://github.com/FormidableLabs/victory-native-xl/issues/556).
+3. Expo package.json
