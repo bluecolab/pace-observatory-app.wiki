@@ -17,8 +17,8 @@ The following files are unused: `WelcomeScreen.js`, `DataPough/WP/Yonk.js`, and 
 **GradientCard** - a better looking [Card](https://reactnativeelements.com/docs/components/card).
 GradientCard Params:
 - imageSource - source of image
-- title - tile
-- buttonText - Text of button
+- title - title
+- buttonText - text of button
 - onButtonPress - event to do when button clicked
 - gradientColors - array of two values to form gradient
 GradientCard Sample:

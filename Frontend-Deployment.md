@@ -11,7 +11,7 @@ Deployment (releasing the app) is a manual process.
     - Feedback Form (https://docs.google.com/forms/d/1EiEnmUMdi-9sctza0u7vyeFb72yeLmUnjuCL5ABabn0/edit)
 - Expo Developer Account 
 - Keys
-  - [Expo Personal Access Token](https://expo.dev/settings/access-tokens) with the name `EXPO_TOKEN`. To add tokens see [here](https://docs.github.com/en/actions/security-for-github-actions/security-guides/using-secrets-in-github-actions#creating-secrets-for-a-repository).
+  - [Expo Personal Access Token](https://expo.dev/settings/access-tokens) with the name `EXPO_TOKEN`. To add tokens to the repo see [here](https://docs.github.com/en/actions/security-for-github-actions/security-guides/using-secrets-in-github-actions#creating-secrets-for-a-repository).
   - To create your Personal Access Token see here: https://expo.dev/settings/access-tokens.
 
 ## Deploying to Android

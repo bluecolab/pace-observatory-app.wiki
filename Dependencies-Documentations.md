@@ -4,7 +4,7 @@
 The tech stack is list of all the languages, frameworks, UI components etc. we use. Hover the &#9432; to learn more. The specific versions of each software (if needed) are listed in the package.json.    
 
 -   Languages
-    -   [JavaScript](https://www.typescriptlang.org/)
+    -   [TypeScript](https://www.typescriptlang.org/)
 -   Library <abbr title="Libraries are pre-written code that helps you create apps. In this case the main library we use for this app is React.">&#9432;</abbr>
     -   [React](https://react.dev) <abbr title="React is the library used to help create the interactive and responsive UIs. It splits the App into components (parts) and if data changes or user interacts it is able to efficiently update them.">&#9432;</abbr>
 -   Framework + UI Components <abbr title="A framework provides additional tools, APIs, and libraries to make development easier.">&#9432;</abbr>
@@ -13,7 +13,7 @@ The tech stack is list of all the languages, frameworks, UI components etc. we u
     -   [Expo](https://expo.dev/) <abbr title="Expo builds on top of React Native and handles all of the setup and configuration normally required. It also provides the ability to get camera or location in a much easier fashion.It also provides helpful tools lke the Expo Go app or Expo EAS services which help make development easier.">&#9432;</abbr>
 -   Visualizations <abbr title="We need visualizations for the graphically displaying water data.
 ">&#9432;</abbr>
-    -   [Victory](https://commerce.nearform.com/open-source/victory-native/) <abbr title="Victory (Victory-Native) is used to create the line and gauge chart.   
+    -   [Victory Native](https://commerce.nearform.com/open-source/victory-native/) <abbr title="Victory (Victory-Native) is used to create the line and gauge chart.   
 ">&#9432;</abbr>
 -   Styling <abbr title="Styling helps control how the app looks, make it visually appealing.
 ">&#9432;</abbr>
