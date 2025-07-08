@@ -1,4 +1,4 @@
-## High Level Frontend Technical Overview
+## Frontend Technical Overview
 ### Tech Stack
 The tech stack is list of all the languages, frameworks, UI components etc. we use. Hover the &#9432; to learn more. The specific versions of each software (if needed) are listed in the package.json.    
 
