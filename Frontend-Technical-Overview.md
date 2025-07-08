@@ -33,3 +33,18 @@ The tech stack is list of all the languages, frameworks, UI components etc. we u
     -   [Expo EAS](https://expo.dev/eas) <abbr title="Expo provides a free service to build apps.">&#9432;</abbr>
 -   Linting <abbr title="Linting is a form of static code analysis, checking the code for potential errors without actually running it.">&#9432;</abbr>
     -   [ESLint](https://eslint.org/) <abbr title="We use ESLint as our linter for the project. Generally make sure there are no errors. Warning are not ideal but can be kept.">&#9432;</abbr>
+
+
+## Custom Components and Files
+### Files
+| File | Purpose |
+| ----- | ------- |
+| style.js | Global stylesheet for whole app. | 
+| styleCard.js | Stylesheet for gradient card. | 
+| package.json | Node/NPM Config file | 
+| eas.json | EAS config file |
+| app.json | Expo Config file | 
+| App.js | Entry file - where the app starts | 
+| ./screens/ | Folder containing all the screens | 
+
+
