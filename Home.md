@@ -1,11 +1,12 @@
-### Welcome 
+## Welcome 
 Welcome to the BlueColab_MobileDataViz wiki!
 
-For general information about the project checkout our main [README.md](https://github.com/bluecolab/BlueColab_MobileDataViz?tab=readme-ov-file#about-the-project). The wiki is intended to give a technical overview of AquaWatch Mobile.
+<hr>
 
-For getting started and testing locally please start with the README:
-- For the frontend: [README.md](../blob/main/aquawatch_mobile_app/README.md#Getting-Started)
-
+### First Read
+Before reading the Wiki, please see read through the following:
+- General info about project: [README.md](https://github.com/bluecolab/BlueColab_MobileDataViz?tab=readme-ov-file#about-the-project). 
+- Getting Started with app: [README.md](../blob/main/aquawatch_mobile_app/README.md)
 
 <hr>
 
