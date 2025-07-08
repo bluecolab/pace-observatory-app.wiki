@@ -16,7 +16,6 @@ Before reading the Wiki, please see read through the following:
 - Frontend
   - [Frontend Technical Overview](./Frontend-Technical-Overview)
   - [Dependencies Documentations](./Dependencies-Documentations)
-  - [Project Structure](./Project-Structure)
   - [Checks And Updates](./Checks-And-Updates)
   - [Configs](./Config.md)
   - [Deployment](./Frontend-Deployment)
