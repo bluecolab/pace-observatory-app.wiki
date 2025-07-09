@@ -11,3 +11,26 @@ Two major 'hacks' documented as follows:
     1d. Commit the changes. See here: https://www.npmjs.com/package/patch-package#set-up
 2. We are over-riding the version of `@shopify/react-native-skia` used by `victory-native` 2.0.0-next.4 - see here: [victory-native-xl#556](https://github.com/FormidableLabs/victory-native-xl/issues/556).
 3. Expo package.json
+
+### Exceptions
+Most often `✖ Validate packages against React Native Directory package metadata` check may throw errors for new dependencies. To add exceptions modify [package.json](../blob/main/aquawatch_mobile_app/package.json). Add the package to expo.doctor.reactNativeDirectoryCheck.exclude list.
+```json
+"expo": {
+    "doctor": {
+      "reactNativeDirectoryCheck": {
+        "exclude": [
+          "react-native-element-dropdown",
+          "moment",
+          "react-native-orientation-locker",
+          "moment",
+          "react-native-navigation-bar",
+          "react-navigation",
+          "react-navigation-stack",
+          "tailwindcss",
+          "luxon",
+          ...more packages here..
+        ]
+      }
+    }
+  },
+```
