@@ -1,7 +1,6 @@
-# Building and Deploying App - Android
-Building (preparation for deployment) is handled by [GitHub Actions](https://docs.github.com/en/actions).
-
-Deployment (releasing the app) is a manual process.
+# Frontend Deployment
+## Building and Deploying App - Android
+Building (preparation for deployment) is handled by [GitHub Actions](https://docs.github.com/en/actions). Deployment (releasing the app) is a manual process.
 
 ## Requirements
 - Google Developer Account
@@ -14,35 +13,44 @@ Deployment (releasing the app) is a manual process.
   - [Expo Personal Access Token](https://expo.dev/settings/access-tokens) with the name `EXPO_TOKEN`. To add tokens to the repo see [here](https://docs.github.com/en/actions/security-for-github-actions/security-guides/using-secrets-in-github-actions#creating-secrets-for-a-repository).
   - To create your Personal Access Token see here: https://expo.dev/settings/access-tokens.
 
-## Deploying to Android
+## Building an Android Store Build
+### Automatic Builds
 1. Test locally
-2. Open a PR that has frontend changes. Must be in aquawatch_mobile_app directory.
-3. Merge the PR into main.
-4. Merge main into the brach `app-build-branch`
-5. A GitHub workflow should be triggred. 
-6. Login into Blue CoLab's Expo account.
+2. Open a PR that has frontend changes. Must be in `aquawatch_mobile_app` directory.
+3. Merge the PR into `main`.
+4. Pull the `main` branch into the branch called `app-build-branch`. (Run `git pull origin main`).
+5. Fix any merge conflicts.
+6. Push the local `app-build-branch` to GitHub.
+5. A GitHub workflow should be triggered. 
+6. Login into Expo account.
 7. Navigate to most recent build (it will be there, but may still be building).
 8. Download the app bundle build once complete. Should be `.aab` file.
-9. Play Console: Create a new release, upload the new bundle for it, create a release notes. Submit it for review by Google Play. 
 
-## Manual Deployment
-One time steps:
+### Manual Builds
+#### One time steps:
 1. In a command line enter: `npm install -g eas-cli`
-2. In a command line enter: `eas login` and login.
+2. In a command line enter: `eas login` and login. Log in with Blue CoLab credentials.
 
-Deployment (Android):
-1. Update version code in app.json
-2. Open terminal in directory of app.
+#### Build Step:
+1. Open terminal in directory of app.
+2. Switch to `app-build-branch` branch.
 3. In a command line enter: `eas build --platform android`. 
+4. Follow step 6 and onwards from above.
 
 > [!IMPORTANT]
 > In general build times should take about 10 minutes. The queue time varies, late nights queues are much shorter. 
 
-4. Navigate to the link given in the command prompt. Wait for the build to finish.
-5. Download the app bundle build once complete. Should be `.aab` file.
-6. Play Console: Create a new release, upload the new bundle for it, create a release notes. Submit it for review by Google Play. 
+## Building an Android Dev Build
+1. Open terminal in directory of app.
+2. Switch to `app-build-branch` branch.
+3. In a command line enter: `eas build --platform android --profile preview`. 
+4. Follow step 6 and onwards from above.
 
-More help:
+## Publishing Android Store Build
+
+## Publishing Dev Build to GitHub
+
+## More help:
 - https://docs.expo.dev/build/setup/
 - https://docs.expo.dev/build-reference/apk/
 - https://www.youtube.com/watch?v=oBWBDaqNuws
