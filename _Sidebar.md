@@ -1,12 +1,16 @@
-- [Home](./Home)
 - [Technical Overview](./Technical-Overview)
 - [Functional Requirements](./Functional-Requirements)
 - Frontend
   - [Frontend Technical Overview](./Frontend-Technical-Overview)
   - [Dependencies Documentations](./Dependencies-Documentations)
-  - [Checks And Updates](./Checks-And-Updates)
   - [Configs](./Config)
+  - [Implemented Workarounds](./Implemented Workarounds)
+  - Code Checks
   - [Deployment](./Frontend-Deployment)
+- Development
+  - Project Management
+  - Sprint Management
+  - Onboarding
 - Other
   - [Units](./Units)
   - [WQI](./WQI)
