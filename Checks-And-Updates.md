@@ -1,5 +1,21 @@
 # Checks and Updates
-We have several checks that run when we build the app. 
+When a PR is opened, several checks run to check the quality of the code:
+
+<img  alt="image" src="https://github.com/user-attachments/assets/e7469a08-e784-4820-987d-201efe411e4e" />
+
+## YAML File
+See: https://github.com/bluecolab/BlueColab_MobileDataViz/blob/main/.github/workflows/check_build.yml
+
+
+## Checks
+### pr-branch-check
+Purpose: The `app-build-branch` should never be merged into `main`. The check verifies that the name of the branch isn't `app-build-branch`.
+
+Local testing: None
+
+Resolution: Please close the PR.
+
+
 
 ## Spell checks
 Learn more: [CSpell](https://cspell.org/about)
