@@ -17,7 +17,7 @@ Before reading the Wiki, please see read through the following:
   - [Frontend Technical Overview](./Frontend-Technical-Overview)
   - [Dependencies Documentations](./Dependencies-Documentations)
   - [Configs](./Config)
-  - [Implemented Workarounds](./Implemented Workarounds)
+  - [Implemented Workarounds](./Implemented-Workarounds)
   - Code Checks
   - [Deployment](./Frontend-Deployment)
 - Development
