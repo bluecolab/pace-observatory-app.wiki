@@ -6,7 +6,7 @@
   - [Configs](./Config)
   - [Implemented Workarounds](./Implemented-Workarounds)
   - Code Checks
-  - [Deployment](./Frontend-Deployment)
+  - [Build & Deployment](./Frontend-Build-and-Deployment)
 - Development
   - Project Management
   - Sprint Management
