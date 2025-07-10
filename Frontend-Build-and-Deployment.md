@@ -13,6 +13,9 @@ Building (preparation for deployment) is handled by [GitHub Actions](https://doc
   - [Expo Personal Access Token](https://expo.dev/settings/access-tokens) with the name `EXPO_TOKEN`. To add tokens to the repo see [here](https://docs.github.com/en/actions/security-for-github-actions/security-guides/using-secrets-in-github-actions#creating-secrets-for-a-repository).
   - To create your Personal Access Token see here: https://expo.dev/settings/access-tokens.
 
+## YAML File
+See: https://github.com/bluecolab/BlueColab_MobileDataViz/blob/main/.github/workflows/frontend_build.yml
+
 ## Building an Android Store Build
 ### Automatic Builds
 1. Test locally
