@@ -19,7 +19,8 @@ Before reading the Wiki, please see read through the following:
   - [Configs](./Config)
   - [Implemented Workarounds](./Implemented-Workarounds)
   - Code Checks
-  - [Deployment](./Frontend-Deployment)
+  - [Build & Deployment](./Frontend-Build-and-Deployment)
+
 - Development
   - Project Management
   - Sprint Management
