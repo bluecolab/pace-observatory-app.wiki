@@ -4,16 +4,29 @@ When a PR is opened, several checks run to check the quality of the code:
 <img  alt="image" src="https://github.com/user-attachments/assets/e7469a08-e784-4820-987d-201efe411e4e" />
 
 ## YAML File
-See: https://github.com/bluecolab/BlueColab_MobileDataViz/blob/main/.github/workflows/check_build.yml
+**See**: https://github.com/bluecolab/BlueColab_MobileDataViz/blob/main/.github/workflows/check_build.yml
 
 
 ## Checks
 ### pr-branch-check
-Purpose: The `app-build-branch` should never be merged into `main`. The check verifies that the name of the branch isn't `app-build-branch`.
+**Purpose**: The `app-build-branch` should never be merged into `main`. The check verifies that the name of the branch isn't `app-build-branch`.
 
-Local testing: None
+**Local testing**: None
 
-Resolution: Please close the PR.
+**Resolution**: Please close the PR.
+
+### setup
+**Purpose**: Installs dependencies needed for later checks. It does validate to make sure all packages are compatible with each other.
+
+**Local testing**: Run the follow command in the `aquawatch_mobile_app` directory:
+```
+npm install
+``` 
+
+**Resolution**: Please look into the error logs. The most common error is likely when package versions conflict. There is no one solution but experiment with using different versions of the packages. From time to time npm does have errors on their end, check their [status site](https://status.npmjs.org/).
+
+
+
 
 
 
