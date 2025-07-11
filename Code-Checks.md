@@ -27,6 +27,8 @@ See: https://github.com/bluecolab/BlueColab_MobileDataViz/actions/runs/161327625
 
 **Resolution**: Please close the PR.
 
+<hr />
+
 ### setup
 **Purpose**: Installs dependencies needed for later checks. It does validate to make sure all packages are compatible with each other.
 
@@ -36,6 +38,8 @@ npm install
 ``` 
 
 **Resolution**: Please look into the error logs. The most common error is likely when package versions conflict. There is no one solution but experiment with using different versions of the packages. From time to time npm does have errors on their end, check their [status site](https://status.npmjs.org/).
+
+<hr />
 
 ### lint
 **Purpose**: Checks the code formatting and also statically checks for potential errors.
@@ -56,6 +60,8 @@ Here, installing the [recommended extensions](https://github.com/bluecolab/BlueC
 
 Additionally this repo has special config files which will auto-format your code, if you have the extensions installed. 
 
+<hr />
+
 ### audit
 **Purpose**: Checks dependencies for any known vulnerabilities. 
 
@@ -69,6 +75,8 @@ npm audit
 npm audit fix
 ```
 
+<hr />
+
 ### spellcheck
 **Purpose**: Checks apps for spelling errors. 
 
@@ -81,6 +89,7 @@ npx cspell .
 
 Here, installing the [recommended extensions](https://github.com/bluecolab/BlueColab_MobileDataViz/tree/main/aquawatch_mobile_app#recommended-software) will help. A blue underline will appear for miss-spelt words. It will offer potential fixes or offer to add the word to `config: aquawatch_mobile_app/.cspell.json`. You can manually add custom words to that file as well.
 
+<hr />
 ### expo-doctor
 **Purpose**: This command performs checks and analyzes the project's codebase for common issues in app config and package.json files, dependency compatibility, configuration files, and the overall health of the project. Learn more: [Expo Doctor](https://docs.expo.dev/develop/tools/#expo-doctor).
 
