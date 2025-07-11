@@ -1,4 +1,4 @@
-``# Checks and Updates
+# Checks and Updates
 When a PR is opened, several checks run to check the quality of the code:
 
 <img  alt="image" src="https://github.com/user-attachments/assets/e7469a08-e784-4820-987d-201efe411e4e" />
