@@ -17,4 +17,3 @@
   - [Resources](./Resources)
     - [Frontend](./Resources#frontend)
     - [APIs](./Resources#apis)
-  - [Versions](./versions)
