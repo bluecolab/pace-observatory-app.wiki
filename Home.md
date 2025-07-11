@@ -31,4 +31,3 @@ Before reading the Wiki, please see read through the following:
   - [Resources](./Resources)
     - [Frontend](./Resources#frontend)
     - [APIs](./Resources#apis)
-  - [Versions](./versions)
