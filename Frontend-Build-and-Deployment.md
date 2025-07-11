@@ -50,8 +50,10 @@ See: https://github.com/bluecolab/BlueColab_MobileDataViz/blob/main/.github/work
 4. Follow step 6 and onwards from above.
 
 ## Publishing Android Store Build
+tbd
 
 ## Publishing Dev Build to GitHub
+tbd
 
 ## More help:
 - https://docs.expo.dev/build/setup/
