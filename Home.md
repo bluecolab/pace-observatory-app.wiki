@@ -18,7 +18,7 @@ Before reading the Wiki, please see read through the following:
   - [Dependencies Documentations](./Dependencies-Documentations)
   - [Configs](./Config)
   - [Implemented Workarounds](./Implemented-Workarounds)
-  - Code Checks
+  - [Code Checks](./Code-Checks)
   - [Build & Deployment](./Frontend-Build-and-Deployment)
 
 - Development
