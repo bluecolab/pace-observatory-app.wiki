@@ -1,4 +1,4 @@
-# Frontend Deployment
+# Frontend Build and Deployment
 ## Building and Deploying App - Android
 Building (preparation for deployment) is handled by [GitHub Actions](https://docs.github.com/en/actions). Deployment (releasing the app) is a manual process.
 
