@@ -90,6 +90,7 @@ npx cspell .
 Here, installing the [recommended extensions](https://github.com/bluecolab/BlueColab_MobileDataViz/tree/main/aquawatch_mobile_app#recommended-software) will help. A blue underline will appear for miss-spelt words. It will offer potential fixes or offer to add the word to `config: aquawatch_mobile_app/.cspell.json`. You can manually add custom words to that file as well.
 
 <hr />
+
 ### expo-doctor
 **Purpose**: This command performs checks and analyzes the project's codebase for common issues in app config and package.json files, dependency compatibility, configuration files, and the overall health of the project. Learn more: [Expo Doctor](https://docs.expo.dev/develop/tools/#expo-doctor).
 
