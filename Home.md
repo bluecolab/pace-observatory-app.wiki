@@ -28,9 +28,9 @@ Before reading the Wiki, please see read through the following:
 
 - Development
 
-  - [Project Management](./Project-Management.md)
+  - [Project Management](./Project-Management)
   - Sprint Management
-  - [Onboarding](./Onboarding.md)
+  - [Onboarding](./Onboarding)
 
 - Other
   - [Units](./Units)
