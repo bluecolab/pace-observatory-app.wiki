@@ -1,5 +1,7 @@
-## List of Resources and Outside Documentation 
+## List of Resources and Outside Documentation
+
 #### Frontend
+
 - [JavaScript Docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript) - Our frontend language
 - [Expo Docs](https://docs.expo.dev/) - Framework
 - [Android Studio](https://developer.android.com/studio/intro) - App Dev for Android
@@ -7,6 +9,7 @@
 - [Google Play Console](https://support.google.com/googleplay/android-developer/answer/6112435?hl=en&ref_topic=3450769&sjid=11159553453248047177-NA) - App Deployment for Android
 
 #### APIs
+
 - Blue CoLab API - we really need one..
 - [USGS/HRECOS](https://github.com/DOI-USGS/dataretrieval-python)
 - [OpenWeatherMap](https://openweathermap.org/api)
