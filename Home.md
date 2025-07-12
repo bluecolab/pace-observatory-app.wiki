@@ -38,3 +38,13 @@ Before reading the Wiki, please see read through the following:
   - [Resources](./Resources)
     - [Frontend](./Resources#frontend)
     - [APIs](./Resources#apis)
+
+### Editing the Wiki
+
+You can edit the Wiki in GitHub.
+
+Alternatively you can clone this repo:
+
+```
+git clone https://github.com/bluecolab/BlueColab_MobileDataViz.wiki.git
+```
