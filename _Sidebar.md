@@ -8,7 +8,7 @@
   - [Code Checks](./Code-Checks)
   - [Build & Deployment](./Frontend-Build-and-Deployment)
 - Development
-  - Project Management
+  - [Project Management](./Project-Management.md)
   - Sprint Management
   - [Onboarding](./Onboarding.md)
 - Other
