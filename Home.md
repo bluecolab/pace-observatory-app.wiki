@@ -37,9 +37,6 @@ Before reading the Wiki, please see read through the following:
 - Other
   - [Units](./Units)
   - [WQI](./WQI)
-  - [Resources](./Resources)
-    - [Frontend](./Resources#frontend)
-    - [APIs](./Resources#apis)
 
 ### Editing the Wiki
 
