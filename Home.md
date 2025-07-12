@@ -29,7 +29,9 @@ Before reading the Wiki, please see read through the following:
 - Development
 
   - [Project Management Part I](./Project-Management-Part-I)
-  - Sprint Management
+  - [Project Management Part II](./Project-Management-Part-II)
+  - [Project Management Part III](./Project-Management-Part-III)
+  - [Sprint Management](./Sprint-Management)
   - [Onboarding](./Onboarding)
 
 - Other
