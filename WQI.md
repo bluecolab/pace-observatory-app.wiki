@@ -1,4 +1,8 @@
-## WQI Weights
+# WQI Weights
+
+These are the constants we use to multiply the values to parameter then sum it.
+
+Learn more: https://bluecolab.pace.edu/water-quality-index-dashboard-2/
 
 | Param | Weight |
 | ----- | ------ |
