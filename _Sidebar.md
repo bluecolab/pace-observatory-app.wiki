@@ -8,9 +8,9 @@
   - [Code Checks](./Code-Checks)
   - [Build & Deployment](./Frontend-Build-and-Deployment)
 - Development
-  - [Project Management](./Project-Management.md)
+  - [Project Management](./Project-Management)
   - Sprint Management
-  - [Onboarding](./Onboarding.md)
+  - [Onboarding](./Onboarding)
 - Other
   - [Units](./Units)
   - [WQI](./WQI)
