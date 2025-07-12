@@ -1,4 +1,4 @@
-# Project Management Part I
+# Project Management Part II
 
 We use [GitHub Projects](https://docs.github.com/en/issues/planning-and-tracking-with-projects) to help manage the development of the app.
 
