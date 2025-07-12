@@ -40,6 +40,8 @@ Each of the above can be added via the linked view by clicking on the small down
 
 <img alt="image" src="https://github.com/user-attachments/assets/38c61df3-e88f-4bf2-8d7f-9336a96abfac" />
 
+<hr/>
+
 ### Current Sprint
 
 [Link](https://github.com/orgs/bluecolab/projects/15/views/6) | [What is it?](https://www.atlassian.com/agile/project-management/sprint-backlog) | [Kanban](https://www.atlassian.com/agile/kanban/boards)
@@ -50,6 +52,8 @@ Each of the above can be added via the linked view by clicking on the small down
 
 <img alt="image" src="https://github.com/user-attachments/assets/0ab07fe6-4535-4780-8f9c-72d052857609" />
 
+<hr/>
+
 ### [Milestone] Boards
 
 [Example Link](https://github.com/orgs/bluecolab/projects/15/views/1)
@@ -58,7 +62,9 @@ Each of the above can be added via the linked view by clicking on the small down
 
 <img alt="image" src="https://github.com/user-attachments/assets/d11738fa-8c9e-4a9d-baab-a36844548803" />
 
-## Done Tasks
+<hr/>
+
+### Done Tasks
 
 [Link](https://github.com/orgs/bluecolab/projects/15/views/5)
 
@@ -66,7 +72,9 @@ Each of the above can be added via the linked view by clicking on the small down
 
 <img alt="image" src="https://github.com/user-attachments/assets/5fe64267-b6ab-4ba6-81f3-6bf500108ca6" />
 
-## All
+<hr/>
+
+### All
 
 [Link](https://github.com/orgs/bluecolab/projects/15/views/7)
 
