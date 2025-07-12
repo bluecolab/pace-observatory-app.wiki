@@ -11,7 +11,7 @@
   - [Project Management Part I](./Project-Management-Part-I)
   - [Project Management Part II](./Project-Management-Part-II)
   - [Project Management Part III](./Project-Management-Part-III)
-  - Sprint Management
+  - [Sprint Management](./Sprint-Management)
   - [Onboarding](./Onboarding)
 - Other
   - [Units](./Units)
