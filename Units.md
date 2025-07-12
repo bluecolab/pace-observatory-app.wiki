@@ -18,4 +18,3 @@ The full list can be found here: https://github.com/bluecolab/BlueColab_MobileDa
 <img alt="image" src="https://github.com/user-attachments/assets/70699ecb-86cb-42b4-8178-55676e27c7c1" />
 
 Credit to Health Dashboard team
-
