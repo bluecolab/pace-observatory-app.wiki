@@ -40,7 +40,7 @@ Views allow us to view specific aspects of the project.
 
 <img alt="image" src="https://github.com/user-attachments/assets/0ab07fe6-4535-4780-8f9c-72d052857609" />
 
-<img  alt="image" src="https://github.com/user-attachments/assets/c44b7305-5e90-419d-8bbb-d34591cfb890" />
+<img alt="image" src="https://github.com/user-attachments/assets/d11738fa-8c9e-4a9d-baab-a36844548803" />
 
 <img alt="image" src="https://github.com/user-attachments/assets/5fe64267-b6ab-4ba6-81f3-6bf500108ca6" />
 
