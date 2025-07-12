@@ -9,6 +9,8 @@
   - [Build & Deployment](./Frontend-Build-and-Deployment)
 - Development
   - [Project Management Part I](./Project-Management-Part-I)
+  - [Project Management Part II](./Project-Management-Part-II)
+  - [Project Management Part III](./Project-Management-Part-III)
   - Sprint Management
   - [Onboarding](./Onboarding)
 - Other
