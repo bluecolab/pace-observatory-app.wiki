@@ -22,6 +22,14 @@ See: https://github.com/bluecolab/BlueColab_MobileDataViz/actions/runs/161327625
 
 <img alt="image" src="https://github.com/user-attachments/assets/ba36f9af-9563-4576-bef5-425e3314416f" />
 
+## Running All Checks Locally
+
+Run the follow command in the `aquawatch_mobile_app` directory:
+
+```
+npm test
+```
+
 ## Checks
 
 ### pr-branch-check
