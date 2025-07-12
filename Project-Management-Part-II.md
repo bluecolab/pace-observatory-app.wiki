@@ -25,5 +25,18 @@ If the above doesn't work, you need to be added to the GitHub org. Please reach 
 
 6. Update the status to `Todo`. Assign the points. priority, label, type, milestone, and sprint.
 
+## Linking Stories and PRs
+1. Open PR with AWM-##, the ## matching that of the story.
+
+2. On the right side look for the 'Development' section. 
+
+3. Click on the settings icon and find the matching story. Select it.
+
+<img alt="image" src="https://github.com/user-attachments/assets/c3da3f0f-62ee-49b7-8195-7e77b92e2ff2" />
+
+4. This links the issues and if the PR is merged. The story is automatically closed by GitHub. 
+
+
+
 
 
