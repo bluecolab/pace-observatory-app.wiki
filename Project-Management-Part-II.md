@@ -6,9 +6,10 @@ View the Project here: https://github.com/orgs/bluecolab/projects/15
 
 If the above doesn't work, you need to be added to the GitHub org. Please reach out to an intern or Leanne for help.
 
-## Creating New Stories 
+## Creating New Stories
+
 1. Check the [Backlog](https://github.com/orgs/bluecolab/projects/15) to make sure there isn't a similar story.
-2. Find the higheset number next to AWM (the key). Note it.
+2. Find the highest number next to AWM (the key). Note it.
 3. Go back to the backlog and hit the plus icon then hit 'Create new issue'.
 
 <img alt="image" src="https://github.com/user-attachments/assets/d134b7ea-1c77-4ca9-96b5-3875b4d65adb" />
@@ -26,17 +27,13 @@ If the above doesn't work, you need to be added to the GitHub org. Please reach 
 6. Update the status to `Todo`. Assign the points. priority, label, type, milestone, and sprint.
 
 ## Linking Stories and PRs
+
 1. Open PR with AWM-##, the ## matching that of the story.
 
-2. On the right side look for the 'Development' section. 
+2. On the right side look for the 'Development' section.
 
 3. Click on the settings icon and find the matching story. Select it.
 
 <img alt="image" src="https://github.com/user-attachments/assets/c3da3f0f-62ee-49b7-8195-7e77b92e2ff2" />
 
-4. This links the issues and if the PR is merged. The story is automatically closed by GitHub. 
-
-
-
-
-
+4. This links the issues and if the PR is merged. The story is automatically closed by GitHub.
