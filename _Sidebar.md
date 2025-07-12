@@ -17,6 +17,5 @@
 - Other
   - [Units](./Units)
   - [WQI](./WQI)
-  - [Resources](./Resources)
-    - [Frontend](./Resources#frontend)
-    - [APIs](./Resources#apis)
+  - [FAQ](./FAQ)
+
