@@ -21,4 +21,4 @@ Go to: https://github.com/orgs/bluecolab/projects/15/settings/fields/203606729 a
 Go to: https://github.com/orgs/bluecolab/projects/15/settings/fields/Status and add it.
 
 ### Remove a X? 
-If it's an story. You can't remove stories. But if you would like to remmove an option, see above but opposite. Be very careful of removing things please.
+If it's an story. You [can't remove stories](https://docs.github.com/en/issues/tracking-your-work-with-issues/administering-issues/deleting-an-issue), just change the status to cancelled. But if you would like to remmove an option, see above but opposite. Be very careful of removing things please.
