@@ -31,8 +31,8 @@ The tech stack is list of all the languages, frameworks, UI components etc. we u
 - Build <abbr title="Converts JavaScript to code runnable by device.">&#9432;</abbr>
   - [Expo EAS](https://expo.dev/eas) <abbr title="Expo provides a free service to build apps.">&#9432;</abbr>
 - Linting <abbr title="Linting is a form of static code analysis, checking the code for potential errors without actually running it.">&#9432;</abbr>
-  - [ESLint](https://eslint.org/) <abbr title="We use ESLint as our linter for the project. Generally make sure there are no errors. Warning are not ideal but can be kept.">&#9432;</abbr>
-
+  - [ESLint](https://eslint.org/) <abbr title="We use ESLint as our linter for the project.">&#9432;</abbr>
+  - [Prettier](https://Prettier.io/) <abbr title="We use Prettier as our formatter.">&#9432;</abbr>
 ### File structure
 
 We use [file-based navigation](https://docs.expo.dev/router/basics/core-concepts/) provided via the [Expo Router](https://docs.expo.dev/router/introduction/) for navigation.
