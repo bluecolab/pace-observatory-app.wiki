@@ -56,7 +56,7 @@ See: https://github.com/bluecolab/BlueColab_MobileDataViz/blob/main/.github/work
 
 1. Open terminal in directory of app.
 2. Switch to `app-build-branch` branch.
-3. In a command line enter: `eas build --platform android --profile preview`.
+3. In a command line enter: `npx eas build --platform android --profile preview`.
 4. Follow step 6 and onwards from above.
 
 ## Publishing Android Store Build
