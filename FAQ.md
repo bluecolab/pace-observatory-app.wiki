@@ -10,7 +10,7 @@ Make sure your phone and computer are connecting to the same network. If that do
 
 ## Hmm that still didn't work?
 
-Yup that happens sometimes. Try doing `npm expo start -c`. This clears the cache.
+Yup that happens sometimes. Try doing `npm expo start -c`. This clears the cache. If you're getting weird TypeScript errors: press Ctrl+Shift+P (for Windows/Linux) or Cmd+Shift+P (macOS). Then search for the type "TypeScript: Restart TS Server", and press it. This will restart TS checker.
 
 ## Where do I learn more about...
 
