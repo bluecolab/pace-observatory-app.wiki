@@ -21,9 +21,10 @@ Building (preparation for deployment) is handled by [GitHub Actions](https://doc
 See: https://github.com/bluecolab/BlueColab_MobileDataViz/blob/main/.github/workflows/frontend_build.yml
 
 ## Building an Android Store Build (.aab)
+
 This is the file that the Google Play Store needs.
 
-### Automaticlly
+### Automatically
 
 1. Test locally
 2. Open a PR that has frontend changes. Must be in `aquawatch_mobile_app` directory.
@@ -54,6 +55,7 @@ This is the file that the Google Play Store needs.
 > In general build times should take about 10 minutes. The queue time varies, late nights queues are much shorter.
 
 ## Building an Android Dev Build (.apk)
+
 This is the file that you can send to any Android device to download the app. This cannot be used by the Google Play Store.
 
 1. Open terminal in directory of app.
