@@ -12,6 +12,7 @@
   - [Project Management Part I](./Project-Management-Part-I)
   - [Project Management Part II](./Project-Management-Part-II)
   - [Project Management Part III](./Project-Management-Part-III)
+  - [Debugging Tips and Tricks](./Debugging-Tips-and-Tricks)
   - [Sprint Management](./Sprint-Management)
   - [Onboarding](./Onboarding)
 - Other
