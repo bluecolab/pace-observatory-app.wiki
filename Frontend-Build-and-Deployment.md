@@ -20,9 +20,10 @@ Building (preparation for deployment) is handled by [GitHub Actions](https://doc
 
 See: https://github.com/bluecolab/BlueColab_MobileDataViz/blob/main/.github/workflows/frontend_build.yml
 
-## Building an Android Store Build
+## Building an Android Store Build (.aab)
+This is the file that the Google Play Store needs.
 
-### Automatic Builds
+### Automaticlly
 
 1. Test locally
 2. Open a PR that has frontend changes. Must be in `aquawatch_mobile_app` directory.
@@ -35,7 +36,7 @@ See: https://github.com/bluecolab/BlueColab_MobileDataViz/blob/main/.github/work
 9. Navigate to most recent build (it will be there, but may still be building).
 10. Download the app bundle build once complete. Should be `.aab` file.
 
-### Manual Builds
+### Manually
 
 #### One time steps:
 
@@ -47,17 +48,20 @@ See: https://github.com/bluecolab/BlueColab_MobileDataViz/blob/main/.github/work
 1. Open terminal in directory of app.
 2. Switch to `app-build-branch` branch.
 3. In a command line enter: `eas build --platform android`.
-4. Follow step 6 and onwards from above.
+4. Follow step 8 and onwards from above.
 
 > [!IMPORTANT]
 > In general build times should take about 10 minutes. The queue time varies, late nights queues are much shorter.
 
-## Building an Android Dev Build
+## Building an Android Dev Build (.apk)
+This is the file that you can send to any Android device to download the app. This cannot be used by the Google Play Store.
 
 1. Open terminal in directory of app.
 2. Switch to `app-build-branch` branch.
 3. In a command line enter: `npx eas build --platform android --profile preview`.
-4. Follow step 6 and onwards from above.
+4. Login into Expo account.
+5. Navigate to most recent build (it will be there, but may still be building).
+6. Download the app bundle build once complete. Should be `.apk` file.
 
 ## Publishing Android Store Build
 
