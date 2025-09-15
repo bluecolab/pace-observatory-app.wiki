@@ -1,17 +1,56 @@
 # Units
 
-## Blue CoLab Units
+## Blue CoLab Units (unconverted)
 
 | Param | Unit  |
 | ----- | ----- |
 | Cond  | µS/cm |
 | DOpct | %     |
 | Sal   | ppt   |
-| Temp  | F     |
+| Temp  | C     |
 | Turb  | NTU   |
 | pH    | N/A   |
 
-The full list can be found here: https://github.com/bluecolab/BlueColab_MobileDataViz/blob/main/aquawatch_mobile_app/hooks/jsons/units.json
+## Hudson Units (unconverted)
+
+| Param | Unit  |
+| ----- | ----- |
+| Cond  | µS/cm |
+| DOpct | %     |
+| DO    | mg/L  | 
+| Sal   | ppt   |
+| Temp  | C     |
+| Turb  | NTU   |
+| pH    | N/A   |
+
+The full list can be found here: https://github.com/bluecolab/BlueColab_MobileDataViz/blob/main/aquawatch_mobile_app/utils/jsons/units.json
+
+
+## Blue CoLab Units (converted)
+
+| Param | Unit  | Method | Final Unit | 
+| ----- | ----- | ----- | ----- |
+| Cond  | µS/cm | x0.00055 | ppt | 
+| DOpct | %     | x1 | % |
+| Sal   | ppt   | x1 | ppt | 
+| Temp  | C     | x1.8 + 32 | F | 
+| Turb  | NTU   | x1 | NTU
+| pH    | N/A   | x1 | N/A | 
+
+## Hudson Units (converted)
+
+| Param | Unit  | Method | Final Unit | 
+| ----- | ----- | ----- | ----- |
+| Cond  | µS/cm | 
+| DOpct | %     |
+| DO    | mg/L  | 
+| Sal   | ppt   |
+| Temp  | C     |
+| Turb  | NTU   |
+| pH    | N/A   |
+
+
+
 
 ## The 'Good', 'Warning', 'Bad' Labels
 
