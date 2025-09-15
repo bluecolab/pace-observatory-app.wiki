@@ -37,6 +37,9 @@ The full list can be found here: https://github.com/bluecolab/BlueColab_MobileDa
 | Turb  | NTU   | x1 | NTU
 | pH    | N/A   | x1 | N/A | 
 
+*Methodology behind the 0.00055 number is as follows, from Justin Brandon "To convert from micro siemens/centimeter to ppm you  multiply by .55
+Then ppm/1000 to get parts per thousand(ppt)."
+
 ## Hudson Units (converted)
 
 | Param | Unit  | Method | Final Unit | 
@@ -49,9 +52,8 @@ The full list can be found here: https://github.com/bluecolab/BlueColab_MobileDa
 | Turb  | FNU | x1 | NTU | 
 | pH    | N/A   | x1 | N/A |
 
-*Methodology behind the 0.00055 number is as follows:
-
-
+*Methodology behind the 0.00055 number is as follows, from Justin Brandon "To convert from micro siemens/centimeter to ppm you  multiply by .55
+Then ppm/1000 to get parts per thousand(ppt)."
 
 ## The 'Good', 'Warning', 'Bad' Labels
 
