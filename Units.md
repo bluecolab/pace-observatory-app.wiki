@@ -30,7 +30,7 @@ The full list can be found here: https://github.com/bluecolab/BlueColab_MobileDa
 
 | Param | Unit  | Method | Final Unit | 
 | ----- | ----- | ----- | ----- |
-| Cond  | µS/cm | x0.00055 | ppt | 
+| Cond  | µS/cm | x0.00055* | ppt | 
 | DOpct | %     | x1 | % |
 | Sal   | ppt   | x1 | ppt | 
 | Temp  | C     | x1.8 + 32 | F | 
@@ -41,14 +41,15 @@ The full list can be found here: https://github.com/bluecolab/BlueColab_MobileDa
 
 | Param | Unit  | Method | Final Unit | 
 | ----- | ----- | ----- | ----- |
-| Cond  | µS/cm |  x0.00055 | ppt | 
+| Cond  | µS/cm |  x0.00055* | ppt | 
 | DOpct | %     | x 1 | % | 
 | DO    | mg/L  | TBD | TBD |
 | Sal   | PSU   | x1 | PPT | 
 | Temp  | C     |  x1.8 + 32 | F | 
 | Turb  | FNU | x1 | NTU | 
-| pH    | N/A   | x1 N/A |
+| pH    | N/A   | x1 | N/A |
 
+*Methodology behind the 0.00055 number is as follows:
 
 
 
