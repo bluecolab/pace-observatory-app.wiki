@@ -24,7 +24,7 @@ See: https://github.com/bluecolab/BlueColab_MobileDataViz/actions/runs/161327625
 
 ## Running All Checks Locally
 
-Run the follow command in the `aquawatch_mobile_app` directory:
+Run the following command in the `aquawatch_mobile_app` directory:
 
 ```
 npm test
@@ -44,12 +44,12 @@ npm test
 
 ### setup
 
-**Purpose**: Installs dependencies needed for later checks. It does validate to make sure all packages are compatible with each other.
+**Purpose**: Installs dependencies needed for later checks. It does validate to make sure all packages are compatible with each other. Special to PR check - there is a package cooldown check. The build will fail if a PR has packages that are uploaded < 24 hours ago.
 
-**Local testing**: Run the follow command in the `aquawatch_mobile_app` directory:
+**Local testing**: Run the following command in the `aquawatch_mobile_app` directory:
 
 ```
-npm install
+npm ci
 ```
 
 **Resolution**: Please look into the error logs. The most common error is likely when package versions conflict. There is no one solution but experiment with using different versions of the packages. From time to time npm does have errors on their end, check their [status site](https://status.npmjs.org/).
@@ -58,9 +58,9 @@ npm install
 
 ### lint
 
-**Purpose**: Checks the code formatting and also statically checks for potential errors.
+**Purpose**: Checks the code formatting and also statically checks for potential errors. It also will scan for TypeScript errors.
 
-**Local testing**: Run the follow command in the `aquawatch_mobile_app` directory:
+**Local testing**: Run the following command in the `aquawatch_mobile_app` directory:
 
 ```
 npm run lint
@@ -84,7 +84,7 @@ Additionally this repo has special config files which will auto-format your code
 
 **Purpose**: Checks dependencies for any known vulnerabilities.
 
-**Local testing**: Run the follow command in the `aquawatch_mobile_app` directory:
+**Local testing**: Run the following command in the `aquawatch_mobile_app` directory:
 
 ```
 npm audit
@@ -102,7 +102,7 @@ npm audit fix
 
 **Purpose**: Checks apps for spelling errors.
 
-**Local testing**: Run the follow command in the `aquawatch_mobile_app` directory:
+**Local testing**: Run the following command in the `aquawatch_mobile_app` directory:
 
 ```
 npx cspell .
@@ -118,7 +118,7 @@ Here, installing the [recommended extensions](https://github.com/bluecolab/BlueC
 
 **Purpose**: This command performs checks and analyzes the project's codebase for common issues in app config and package.json files, dependency compatibility, configuration files, and the overall health of the project. Learn more: [Expo Doctor](https://docs.expo.dev/develop/tools/#expo-doctor).
 
-**Local testing**: Run the follow command in the `aquawatch_mobile_app` directory:
+**Local testing**: Run the following command in the `aquawatch_mobile_app` directory:
 
 ```
 npx expo-doctor
