@@ -1,6 +1,6 @@
 ## Dependencies Documentations
 
-All dependencies are found in the project's `package.json`.
+All dependencies are found in the project's `package.json` and `package-lock.json`.
 
 ### Adding New Dependencies
 
@@ -52,7 +52,7 @@ Getting funky errors with dependencies? Expect it to work but it doesn't? Start 
   ```
 4. Reinstall dependencies:
  ```bash
- npm i
+ npm ci
 ````
 
 5. Clear the bundler cache and start:
@@ -76,3 +76,8 @@ At times Expo made have major version updates (i.e. 52->53). In that case:
 4. Read the [SDK Changelogs](https://docs.expo.dev/workflow/upgrading-expo-sdk-walkthrough/#sdk-changelogs) for any notes or other instructions.
 
 We want to keep updated with latest SDKs to (A) So we can continue to use Expo Go (B) Maintain compliance with latest Android Play Store Requirements
+
+### Supply Chain Attacks
+In reaction to the rise of supply chain attacks, as devs avoid using packages that are less then a day old, they can have malicous code. 
+
+Our SBOM - Software Bill of Materials can be found [here](https://github.com/bluecolab/BlueColab_MobileDataViz/network/dependencies). In an event of an supply chain attack check packages there for malicious packages.
