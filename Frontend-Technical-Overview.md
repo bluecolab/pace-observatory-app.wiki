@@ -20,13 +20,14 @@ The tech stack is list of all the languages, frameworks, UI components etc. we u
 - API Requests
   - [Axios](https://axios-http.com/) <abbr title="Axios is a library used to make the API requests.">&#9432;</abbr>
 - Date Handler <abbr title="We use third-party libraries as the built in Date object has quirks and limitations.">&#9432;</abbr>
-  - [Luxon](https://moment.github.io/luxon/#/) <abbr title="Luxon is our way of managing time.">&#9432;</abbr>
+  - [date-fns](https://date-fns.org/) <abbr title="date-fns is our way of managing time.">&#9432;</abbr>
 - Local Previewing
   - [Expo CLI](https://docs.expo.dev/more/expo-cli/) <abbr title="Expo provides many tools to help with testing and previewing.">&#9432;</abbr>
 - Bundler <abbr title="A bundler is used during the build process. It combines all the JavaScript, assets, and dependencies into one big file.">&#9432;</abbr>
   - [Metro](https://metrobundler.dev/) <abbr title="Metro is a bundler that was built for React Native apps. Some configuration, such as those for Nativewind can be found on metro.config.js.">&#9432;</abbr>
 - Compiler <abbr title="A compiler converts any newer JavaScript syntax into JavaScript that's supported by React Native. 
-  ">&#9432;</abbr> - [Babel](https://babeljs.io/) <abbr title="Babel is the compiler used for React Native/Expo apps. Some configurations, such as plugins may be specified here.
+  ">&#9432;</abbr>
+  - [Babel](https://babeljs.io/) <abbr title="Babel is the compiler used for React Native/Expo apps. Some configurations, such as plugins may be specified here.
   ">&#9432;</abbr>
 - Build <abbr title="Converts JavaScript to code runnable by device.">&#9432;</abbr>
   - [Expo EAS](https://expo.dev/eas) <abbr title="Expo provides a free service to build apps.">&#9432;</abbr>
