@@ -3,7 +3,7 @@
 title: CORS
 ---
 stateDiagram-v2
-    site1: my-site.com
+    site1: my-site.com in browser
     site2: colabprod01.pace.edu
     site1 --> site2: makes a request to
     site3: browser allows response
