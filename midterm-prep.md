@@ -1,6 +1,6 @@
 ```mermaid
 ---
-title: Simple sample
+title: CORS
 ---
 stateDiagram-v2
     site1: my-site.com
