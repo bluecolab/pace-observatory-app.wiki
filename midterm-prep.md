@@ -14,3 +14,12 @@ stateDiagram-v2
 
 
 ```
+
+
+```mermaid
+gantt
+    title A Gantt Diagram
+    dateFormat YYYY-MM-DD
+    section AWM-64 - Shift focus to greater Pace Community
+        Remove Wildlife Page    :a1, 2025-09-15, 2025-09-26
+```
