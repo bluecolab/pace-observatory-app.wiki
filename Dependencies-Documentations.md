@@ -44,8 +44,6 @@ Getting funky errors with dependencies? Expect it to work but it doesn't? Start 
    ```bash
    npx expo start -c
    ```
-
-````
 3.  Remove the node_modules directory. Do it manually or via the command line:
   ```bash
   rm -rf node_modules
@@ -53,7 +51,7 @@ Getting funky errors with dependencies? Expect it to work but it doesn't? Start 
 4. Reinstall dependencies:
  ```bash
  npm ci
-````
+
 
 5. Clear the bundler cache and start:
    ```bash
