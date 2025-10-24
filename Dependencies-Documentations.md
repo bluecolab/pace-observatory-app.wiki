@@ -51,7 +51,7 @@ Getting funky errors with dependencies? Expect it to work but it doesn't? Start 
 4. Reinstall dependencies:
  ```bash
  npm ci
-
+```
 
 5. Clear the bundler cache and start:
    ```bash
